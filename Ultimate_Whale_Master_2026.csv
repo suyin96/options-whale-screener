@@ -1,31 +1,31 @@
 Ticker,Name,Sector,Price,Fair_Value,Upside_%,Stop_Loss,Target_Sell,ROE_%,Rev_Growth_%,Trap_Warning,Dividend_Yield_%,Quality_Score
-TPR,"Tapestry, Inc.",Consumer Cyclical,132.8,223.68,68.4,117.29,223.68,433.8,11.1,NO,139.0,502.20000000000005
-SNDK,Sandisk Corporation,Technology,835.06,3597.2,330.8,768.26,3597.2,141.2,377.9,NO,0.0,472.0
-MPC,Marathon Petroleum Corporation,Energy,372.74,1451.01,289.3,350.38,1451.01,60.5,60.9,NO,118.0,349.8
-WDC,Western Digital Corporation,Technology,263.78,817.36,209.9,216.3,817.36,129.6,55.5,NO,27.0,339.5
-VLO,Valero Energy Corporation,Energy,346.45,1264.14,264.9,325.66,1264.14,46.9,46.5,NO,139.0,311.79999999999995
-PSX,Phillips 66,Energy,245.72,896.42,264.8,230.98,896.42,39.8,46.4,NO,217.0,304.6
-MU,"Micron Technology, Inc.",Technology,690.0,2136.99,209.7,565.8,2136.99,88.3,379.3,NO,9.0,298.0
-STX,Seagate Technology Holdings PLC,Technology,460.99,548.26,18.9,379.82,623.33,259.4,61.0,NO,66.0,278.29999999999995
-HIG,"The Hartford Insurance Group, I",Financial Services,133.99,429.52,220.6,125.95,429.52,23.3,3.9,NO,200.0,243.9
-EOG,"EOG Resources, Inc.",Energy,147.13,445.34,202.7,138.3,445.34,25.8,42.7,NO,299.0,228.5
-AMP,"Ameriprise Financial, Inc.",Financial Services,501.49,1276.5,154.5,456.64,1276.5,72.0,6.1,NO,136.0,226.5
-APP,Applovin Corporation,Communication Services,391.22,426.94,9.1,320.8,532.06,210.1,55.5,NO,0.0,219.2
-MA,Mastercard Incorporated,Financial Services,652.7,549.41,-15.8,612.49,733.11,231.4,14.0,NO,53.0,215.6
-CL,Colgate-Palmolive Company,Consumer Defensive,96.56,41.7,-56.8,90.77,108.15,231.7,4.6,NO,220.0,174.89999999999998
-KEY,KeyCorp,Financial Services,20.85,52.33,151.0,19.07,52.33,11.2,11.5,NO,393.0,162.2
-CTSH,Cognizant Technology Solutions ,Technology,64.72,157.55,143.4,60.44,157.55,17.4,4.6,NO,204.0,160.8
-C,"Citigroup, Inc.",Financial Services,119.05,294.98,147.8,108.06,294.98,9.4,8.0,NO,225.0,157.20000000000002
-STZ,"Constellation Brands, Inc.",Consumer Defensive,141.97,321.14,126.2,133.45,321.14,24.0,6.1,NO,290.0,150.2
-PFG,Principal Financial Group Inc,Financial Services,110.91,258.18,132.8,103.05,258.18,16.1,25.4,NO,307.0,148.9
-GS,"Goldman Sachs Group, Inc. (The)",Financial Services,865.82,1999.56,130.9,777.71,1999.56,17.7,23.3,NO,231.0,148.6
-RF,Regions Financial Corporation,Financial Services,28.31,66.43,134.7,26.0,66.43,12.4,5.2,NO,424.0,147.1
-FOX,Fox Corporation,Communication Services,59.5,135.12,127.1,55.93,135.12,16.6,22.3,NO,97.0,143.7
-MET,"MetLife, Inc.",Financial Services,98.27,219.94,123.8,92.19,219.94,19.9,18.2,NO,241.0,143.7
-EXPE,"Expedia Group, Inc.",Consumer Cyclical,259.24,425.22,64.0,230.39,425.22,76.7,11.9,NO,74.0,140.7
-NVDA,NVIDIA Corporation,Technology,186.64,227.41,21.8,153.09,253.74,117.2,105.9,NO,54.0,139.0
-NTAP,"NetApp, Inc.",Technology,169.19,203.84,20.5,148.7,210.17,114.8,29.9,NO,123.0,135.3
-AIG,"American International Group, I",Financial Services,77.75,176.24,126.7,73.08,176.24,8.2,16.4,NO,257.0,134.9
-GEV,GE Vernova Inc.,Industrials,774.11,1095.09,41.5,708.59,1095.09,93.0,26.8,NO,26.0,134.5
-CFG,"Citizens Financial Group, Inc.",Financial Services,63.24,142.31,125.0,57.7,142.31,8.9,11.9,NO,329.0,133.9
-HAL,Halliburton Company,Energy,31.84,68.42,114.9,29.93,68.42,18.8,1.8,NO,214.0,133.70000000000002
+TPR,"Tapestry, Inc.",Consumer Cyclical,132.41,223.68,68.9,116.94,223.68,433.8,11.1,NO,140.0,502.70000000000005
+SNDK,Sandisk Corporation,Technology,885.01,3597.2,306.5,814.21,3597.2,141.2,377.9,NO,0.0,447.7
+MPC,Marathon Petroleum Corporation,Energy,414.65,1451.01,249.9,389.77,1451.01,60.5,60.9,NO,106.0,310.4
+WDC,Western Digital Corporation,Technology,295.65,817.36,176.5,242.43,817.36,129.6,55.5,NO,24.0,306.1
+VLO,Valero Energy Corporation,Energy,379.83,1264.14,232.8,357.04,1264.14,46.9,46.5,NO,126.0,279.7
+PSX,Phillips 66,Energy,264.9,896.42,238.4,249.01,896.42,39.8,46.4,NO,201.0,278.2
+STX,Seagate Technology Holdings PLC,Technology,528.29,548.26,3.8,435.27,714.33,259.4,61.0,NO,58.0,263.2
+MU,"Micron Technology, Inc.",Technology,778.31,2136.99,174.6,638.21,2136.99,88.3,379.3,NO,8.0,262.9
+HIG,"The Hartford Insurance Group, I",Financial Services,137.48,431.25,213.7,129.23,431.25,23.3,3.9,NO,195.0,237.0
+AMP,"Ameriprise Financial, Inc.",Financial Services,519.43,1291.16,148.6,472.97,1291.16,72.0,6.1,NO,131.0,220.6
+MA,Mastercard Incorporated,Financial Services,661.19,549.41,-16.9,620.46,742.65,231.4,14.0,NO,53.0,214.5
+APP,Applovin Corporation,Communication Services,409.1,426.94,4.4,335.46,556.38,210.1,55.5,NO,0.0,214.5
+EOG,"EOG Resources, Inc.",Energy,158.32,445.34,181.3,148.82,445.34,25.8,42.7,NO,278.0,207.10000000000002
+CL,Colgate-Palmolive Company,Consumer Defensive,99.67,41.7,-58.2,93.69,111.63,231.7,4.6,NO,213.0,173.5
+CTSH,Cognizant Technology Solutions ,Technology,63.01,157.55,150.0,58.84,157.55,17.4,4.6,NO,209.0,167.4
+NVDA,NVIDIA Corporation,Technology,162.85,227.41,39.6,133.58,227.41,117.2,105.9,NO,61.0,156.8
+KEY,KeyCorp,Financial Services,21.46,52.33,143.8,19.63,52.33,11.2,11.5,NO,382.0,155.0
+C,"Citigroup, Inc.",Financial Services,124.01,294.98,137.9,112.56,294.98,9.4,8.0,NO,216.0,147.3
+NEM,Newmont Corporation,Basic Materials,113.14,247.82,119.0,106.35,247.82,27.3,15.2,NO,92.0,146.3
+STZ,"Constellation Brands, Inc.",Consumer Defensive,145.61,321.14,120.5,136.87,321.14,24.0,6.1,NO,283.0,144.5
+PFG,Principal Financial Group Inc,Financial Services,113.55,258.18,127.4,105.5,258.18,16.1,25.4,NO,299.0,143.5
+RF,Regions Financial Corporation,Financial Services,28.86,66.43,130.2,26.5,66.43,12.4,5.2,NO,416.0,142.6
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,257.97,425.22,64.8,229.26,425.22,76.7,11.9,NO,74.0,141.5
+FOX,Fox Corporation,Communication Services,61.11,135.12,121.1,57.44,135.12,16.6,22.3,NO,95.0,137.7
+GS,"Goldman Sachs Group, Inc. (The)",Financial Services,916.56,1999.56,118.2,823.29,1999.56,17.7,23.3,NO,218.0,135.9
+MET,"MetLife, Inc.",Financial Services,102.65,221.66,115.9,96.3,221.66,19.9,18.2,NO,231.0,135.8
+OXY,Occidental Petroleum Corporatio,Energy,58.75,129.09,119.7,55.22,129.09,13.2,19.0,NO,191.0,132.9
+GEV,GE Vernova Inc.,Industrials,803.13,1095.09,36.4,735.15,1095.09,93.0,26.8,NO,25.0,129.4
+NTAP,"NetApp, Inc.",Technology,181.37,203.84,12.4,159.4,225.31,114.8,29.9,NO,115.0,127.2
+CFG,"Citizens Financial Group, Inc.",Financial Services,65.26,142.31,118.1,59.54,142.31,8.9,11.9,NO,319.0,127.0

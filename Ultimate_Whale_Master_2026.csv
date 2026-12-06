@@ -1,31 +1,31 @@
 Ticker,Name,Sector,Price,Fair_Value,Upside_%,Stop_Loss,Target_Sell,ROE_%,Rev_Growth_%,Trap_Warning,Dividend_Yield_%,Quality_Score
-HPQ,HP Inc.,Technology,32.15,39.35,22.4,29.04,39.35,2679.6,9.3,NO,386.0,2702.0
-SNDK,Sandisk Corporation,Technology,85.36,449.65,426.8,78.53,449.65,141.2,377.9,NO,0.0,568.0
-TPR,"Tapestry, Inc.",Consumer Cyclical,128.02,221.09,72.7,113.07,221.09,433.8,11.1,NO,145.0,506.5
-MPC,Marathon Petroleum Corporation,Energy,359.8,1507.65,319.0,338.21,1507.65,60.5,60.9,NO,122.0,379.5
-MU,"Micron Technology, Inc.",Technology,646.95,2299.43,255.4,530.5,2299.43,88.3,379.3,NO,9.0,343.7
-VLO,Valero Energy Corporation,Energy,329.39,1264.14,283.8,309.63,1264.14,46.9,46.5,NO,146.0,330.7
-WDC,Western Digital Corporation,Technology,292.11,876.3,200.0,239.53,876.3,129.6,55.5,NO,24.0,329.6
-PSX,Phillips 66,Energy,242.12,919.42,279.7,227.59,919.42,39.8,46.4,NO,220.0,319.5
-STX,Seagate Technology Holdings PLC,Technology,509.66,548.26,7.6,419.92,689.14,259.4,61.0,NO,60.0,267.0
-HIG,"The Hartford Insurance Group, I",Financial Services,139.58,429.52,207.7,131.21,429.52,23.3,3.9,NO,192.0,231.0
-EOG,"EOG Resources, Inc.",Energy,148.7,445.34,199.5,139.78,445.34,25.8,42.7,NO,296.0,225.3
-AMP,"Ameriprise Financial, Inc.",Financial Services,507.12,1276.5,151.7,461.76,1276.5,72.0,6.1,NO,134.0,223.7
-APP,Applovin Corporation,Communication Services,399.21,449.65,12.6,327.35,542.93,210.1,55.5,NO,0.0,222.7
-MA,Mastercard Incorporated,Financial Services,666.96,549.41,-17.6,625.88,749.13,231.4,14.0,NO,52.0,213.8
-NVDA,NVIDIA Corporation,Technology,150.49,269.68,79.2,123.44,269.68,117.4,103.2,NO,66.0,196.60000000000002
-CL,Colgate-Palmolive Company,Consumer Defensive,99.76,41.7,-58.2,93.77,111.73,231.7,4.6,NO,213.0,173.5
-KEY,KeyCorp,Financial Services,20.5,53.19,159.5,18.75,53.19,11.2,11.5,NO,400.0,170.7
-C,"Citigroup, Inc.",Financial Services,115.59,300.73,160.2,104.92,300.73,9.4,8.0,NO,232.0,169.6
-GS,"Goldman Sachs Group, Inc. (The)",Financial Services,812.87,2029.17,149.6,730.15,2029.17,17.7,23.3,NO,246.0,167.29999999999998
-CTSH,Cognizant Technology Solutions ,Technology,63.42,157.55,148.4,59.22,157.55,17.4,4.6,NO,208.0,165.8
-NEM,Newmont Corporation,Basic Materials,106.87,247.82,131.9,100.46,247.82,27.3,15.2,NO,97.0,159.20000000000002
-EXPE,"Expedia Group, Inc.",Consumer Cyclical,246.62,434.69,76.3,219.18,434.69,76.7,11.9,NO,78.0,153.0
-OXY,Occidental Petroleum Corporatio,Energy,54.17,129.66,139.4,50.92,129.66,13.2,19.0,NO,207.0,152.6
-STZ,"Constellation Brands, Inc.",Consumer Defensive,140.98,321.14,127.8,132.52,321.14,24.0,6.1,NO,292.0,151.8
-RF,Regions Financial Corporation,Financial Services,28.1,67.21,139.2,25.8,67.21,12.4,5.2,NO,427.0,151.6
-PFG,Principal Financial Group Inc,Financial Services,110.87,258.18,132.9,103.01,258.18,16.1,25.4,NO,307.0,149.0
-BBY,"Best Buy Co., Inc.",Consumer Cyclical,104.18,204.7,96.5,94.11,204.7,50.5,5.8,NO,369.0,147.0
-FOX,Fox Corporation,Communication Services,58.87,135.12,129.5,55.34,135.12,16.6,22.3,NO,99.0,146.1
-GEV,GE Vernova Inc.,Industrials,735.31,1095.09,48.9,673.07,1095.09,93.0,26.8,NO,27.0,141.9
-CFG,"Citizens Financial Group, Inc.",Financial Services,62.54,144.04,130.3,57.06,144.04,8.9,11.9,NO,333.0,139.20000000000002
+HPQ,HP Inc.,Technology,31.5,38.19,21.2,28.54,38.19,2679.6,9.3,NO,394.0,2700.7999999999997
+TPR,"Tapestry, Inc.",Consumer Cyclical,128.29,223.68,74.4,113.84,223.68,433.8,11.1,NO,144.0,508.20000000000005
+SNDK,Sandisk Corporation,Technology,102.46,449.65,338.9,94.26,449.65,141.2,377.9,NO,0.0,480.09999999999997
+MPC,Marathon Petroleum Corporation,Energy,376.21,1451.01,285.7,353.64,1451.01,60.5,60.9,NO,117.0,346.2
+VLO,Valero Energy Corporation,Energy,356.38,1264.14,254.7,335.0,1264.14,46.9,46.5,NO,135.0,301.59999999999997
+PSX,Phillips 66,Energy,251.83,896.42,256.0,236.72,896.42,39.8,46.4,NO,211.0,295.8
+WDC,Western Digital Corporation,Technology,315.64,817.36,159.0,258.82,817.36,129.6,55.5,NO,22.0,288.6
+MU,"Micron Technology, Inc.",Technology,727.08,2136.99,193.9,596.21,2136.99,88.3,379.3,NO,8.0,282.2
+STX,Seagate Technology Holdings PLC,Technology,543.12,548.26,0.9,446.27,736.82,259.4,61.0,NO,56.0,260.29999999999995
+HIG,"The Hartford Insurance Group, I",Financial Services,134.47,429.52,219.4,126.4,429.52,23.3,3.9,NO,199.0,242.70000000000002
+AMP,"Ameriprise Financial, Inc.",Financial Services,497.53,1277.65,156.8,453.83,1277.65,72.0,6.1,NO,137.0,228.8
+EOG,"EOG Resources, Inc.",Energy,149.91,445.34,197.1,140.92,445.34,25.8,42.7,NO,294.0,222.9
+APP,Applovin Corporation,Communication Services,387.49,426.94,10.2,318.92,524.63,210.1,55.5,NO,0.0,220.29999999999998
+MA,Mastercard Incorporated,Financial Services,668.06,547.4,-18.1,627.87,748.44,231.4,14.0,NO,60.0,213.3
+NVDA,NVIDIA Corporation,Technology,138.81,267.66,92.8,113.82,267.66,117.4,103.2,NO,72.0,210.2
+KEY,KeyCorp,Financial Services,19.22,52.33,172.3,17.58,52.33,11.2,11.5,NO,427.0,183.5
+CL,Colgate-Palmolive Company,Consumer Defensive,99.08,41.7,-57.9,93.14,110.97,231.7,4.6,NO,214.0,173.79999999999998
+GS,"Goldman Sachs Group, Inc. (The)",Financial Services,819.5,2029.17,147.6,735.26,2029.17,17.7,23.3,NO,244.0,165.29999999999998
+RF,Regions Financial Corporation,Financial Services,26.43,66.43,151.3,24.27,66.43,12.4,5.2,NO,454.0,163.70000000000002
+C,"Citigroup, Inc.",Financial Services,116.59,294.98,153.0,105.78,294.98,9.4,8.0,NO,230.0,162.4
+CTSH,Cognizant Technology Solutions ,Technology,66.02,157.55,138.6,61.66,157.55,17.4,4.6,NO,200.0,156.0
+PFG,Principal Financial Group Inc,Financial Services,109.73,257.89,135.0,101.99,257.89,16.1,25.4,NO,310.0,151.1
+OXY,Occidental Petroleum Corporatio,Energy,54.56,129.09,136.6,51.29,129.09,13.2,19.0,NO,205.0,149.79999999999998
+NTAP,"NetApp, Inc.",Technology,172.42,225.4,30.7,151.03,225.4,118.6,34.9,NO,121.0,149.29999999999998
+CFG,"Citizens Financial Group, Inc.",Financial Services,59.25,142.31,140.2,54.07,142.31,8.9,11.9,NO,351.0,149.1
+COF,Capital One Financial Corporati,Financial Services,177.09,422.69,138.7,161.34,422.69,9.4,6.2,NO,181.0,148.1
+NEM,Newmont Corporation,Basic Materials,114.43,247.82,116.6,107.56,247.82,27.3,15.2,NO,91.0,143.9
+MET,"MetLife, Inc.",Financial Services,99.53,222.81,123.9,93.45,222.81,19.9,18.2,NO,238.0,143.8
+STZ,"Constellation Brands, Inc.",Consumer Defensive,147.31,321.14,118.0,138.47,321.14,24.0,6.1,NO,280.0,142.0
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,258.23,425.22,64.7,228.83,425.22,76.7,11.9,NO,74.0,141.4
